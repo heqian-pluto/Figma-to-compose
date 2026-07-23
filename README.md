@@ -195,7 +195,7 @@ AI-generated UI can be wrong. Always review layout, tokens, and assets before sh
 
 ## License
 
-Licensed under the terms of the repository [`LICENSE`](LICENSE) file (if present). Recommended: **Apache-2.0** or **MIT**.
+**Apache-2.0**
 
 ## Related
 
